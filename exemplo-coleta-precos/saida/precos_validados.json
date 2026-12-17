@@ -1,0 +1,37 @@
+[
+  {
+    "data": "2026-12-10",
+    "produto": "Ovo branco",
+    "praca": "Praça A",
+    "unidade": "caixa 30 dúzias",
+    "preco": 182.5
+  },
+  {
+    "data": "2026-12-10",
+    "produto": "Ovo vermelho",
+    "praca": "Praça A",
+    "unidade": "caixa 30 dúzias",
+    "preco": 195.0
+  },
+  {
+    "data": "2026-12-11",
+    "produto": "Ovo branco",
+    "praca": "Praça A",
+    "unidade": "caixa 30 dúzias",
+    "preco": 185.0
+  },
+  {
+    "data": "2026-12-11",
+    "produto": "Ovo vermelho",
+    "praca": "Praça A",
+    "unidade": "caixa 30 dúzias",
+    "preco": 198.75
+  },
+  {
+    "data": "2026-12-12",
+    "produto": "Ovo vermelho",
+    "praca": "Praça A",
+    "unidade": "caixa 30 dúzias",
+    "preco": 201.0
+  }
+]
